@@ -2,13 +2,11 @@
 
 <!-- Gradient-style profile banner -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8798e8,100:c78bd2&height=190&section=header&text=Syed%20Mohammed%20Saad&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Data%20Analyst%20%7C%20Business%20Intelligence%20%7C%20Data%20Science&descAlignY=59&descSize=15" />
-
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1100&color=A855F7&center=true&vCenter=true&width=650&lines=Turning+data+into+actionable+insights;Building+interactive+Power+BI+dashboards;Exploring+SQL%2C+Python+%26+Machine+Learning;Learning+and+building+every+day" alt="Typing SVG" />
 </a>
 
 <br/>
-
 <img src="https://img.shields.io/badge/B.E.-Computer%20Science-303846?style=for-the-badge" />
 <img src="https://img.shields.io/badge/ATME%20College%20of%20Engineering-8B5CF6?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Graduation-2026-303846?style=for-the-badge" />
@@ -16,12 +14,10 @@
 <img src="https://img.shields.io/badge/📍-Mysore%2C%20Karnataka%2C%20India-20212c?style=for-the-badge" />
 
 <br/><br/>
-
 <a href="https://syedmohammedsaad.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-111827?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/syed-mohammed-saad-datascience"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:syedmohammedsaad2586@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://github.com/syedmohammedsaad"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-
 <br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=syedmohammedsaad&style=flat-square&color=8b5cf6&label=PROFILE+VIEWS" />
@@ -39,7 +35,6 @@ I am a Computer Science engineering graduate from **ATME College of Engineering,
 I enjoy working with data throughout its lifecycle — from collecting, cleaning, and validating datasets to analysing patterns, building dashboards, and communicating insights that support better decisions.
 
 My interests include:
-
 - 📊 Exploring datasets and discovering meaningful business trends.
 - 🧮 Writing SQL queries and working with relational databases.
 - 📈 Building interactive dashboards and KPI reports in Power BI.
@@ -56,19 +51,16 @@ My interests include:
 
 ### Languages & Data Analysis
 <img src="https://skillicons.dev/icons?i=python,mysql,postgres" />
-
 ### Analytics & Visualization
 <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=111111" />
 <img src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
 <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
 <img src="https://img.shields.io/badge/Power%20Query-5A2C91?style=for-the-badge&logo=microsoftpowerbi&logoColor=white" />
-
 ### Python Libraries & Tools
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
-
 ### Developer Tools
 <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 
@@ -77,7 +69,6 @@ My interests include:
 ---
 
 ## 🤖 Analytics & Data Science Focus
-
 | Domain | Skills / Focus Areas |
 |---|---|
 | Data Analytics | Data cleaning, validation, EDA, trend analysis |
@@ -108,6 +99,26 @@ An end-to-end analytics project examining procurement spend, supplier performanc
 <a href="https://github.com/syedmohammedsaad/Manufacturing-Procurement-Supplier-Performance-Analytics"><img src="https://img.shields.io/badge/VIEW%20REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </details>
 
+<details open>
+<summary><b>🛡️ InsightGuard – AI-Powered Financial Fraud Detection</b></summary>
+<br/>
+
+An end-to-end financial fraud detection and intelligent analytics platform that combines machine learning, explainable AI and business intelligence to analyse financial transactions and identify potentially suspicious patterns.
+
+| Attribute | Details |
+|---|---|
+| Tools | Python · Scikit-learn · XGBoost · SHAP · SQL · Power BI · Streamlit |
+| Machine Learning | Logistic Regression, Random Forest and XGBoost experimentation |
+| Explainable AI | SHAP feature importance, summary and waterfall visualizations |
+| Data Engineering | Modular ETL pipeline for extraction, transformation and loading |
+| Analytics | SQL-based transaction, fraud-risk and model-performance analysis |
+| Dashboard | Power BI fraud overview, fraud analytics and model explainability |
+| Application | Interactive Streamlit application with AI-assisted SQL functionality |
+
+<a href="https://github.com/syedmohammedsaad/InsightGuard"><img src="https://img.shields.io/badge/VIEW%20REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://syedmohammedsaad-insightguard-appapp-klnbdw.streamlit.app/"><img src="https://img.shields.io/badge/LIVE%20DEMO-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" /></a>
+</details>
+
 <details>
 <summary><b>📦 Demand Forecasting & Inventory Replenishment Optimization</b></summary>
 <br/>
@@ -125,7 +136,6 @@ A project focused on analysing historical demand patterns and using forecasting 
 <details>
 <summary><b>🚚 Supply Chain & Inventory Optimization</b></summary>
 <br/>
-
 Explores supply-chain and inventory performance to identify operational trends and potential optimization opportunities.
 
 <a href="https://github.com/syedmohammedsaad/Supply-Chain-Inventory-Optimization-Analysis"><img src="https://img.shields.io/badge/VIEW%20REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
@@ -134,7 +144,6 @@ Explores supply-chain and inventory performance to identify operational trends a
 <details>
 <summary><b>💳 Credit Risk & Loan Default Prediction</b></summary>
 <br/>
-
 A predictive analytics project exploring loan-default patterns to support credit-risk assessment.
 
 <a href="https://github.com/syedmohammedsaad/Credit-Risk-Loan-Default-Prediction"><img src="https://img.shields.io/badge/VIEW%20REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
@@ -255,12 +264,10 @@ goal:
 ## 🤝 Connect With Me
 
 <div align="center">
-
 <a href="mailto:syedmohammedsaad2586@gmail.com"><img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/syed-mohammed-saad-datascience"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://github.com/syedmohammedsaad"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 <a href="https://syedmohammedsaad.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-
 <br/><br/>
 
 *“Great insights begin with asking better questions of data.”*
