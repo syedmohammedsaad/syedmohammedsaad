@@ -47,23 +47,30 @@ My interests include:
 
 ## ⚙️ Tech Stack
 
+### 💻 Languages & Databases
 <div align="center">
+  <img src="https://skillicons.dev/icons?i=python,mysql,postgres" alt="Python, MySQL and PostgreSQL" />
+</div>
 
-### Languages & Data Analysis
-<img src="https://skillicons.dev/icons?i=python,mysql,postgres" />
-### Analytics & Visualization
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=111111" />
-<img src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
-<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
-<img src="https://img.shields.io/badge/Power%20Query-5A2C91?style=for-the-badge&logo=microsoftpowerbi&logoColor=white" />
-### Python Libraries & Tools
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
-### Developer Tools
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+### 📊 Analytics & Visualization
+<div align="center">
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=111111" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel" />
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau" />
+  <img src="https://img.shields.io/badge/Power%20Query-5A2C91?style=for-the-badge&logo=microsoftpowerbi&logoColor=white" alt="Power Query" />
+</div>
 
+### 🐍 Python Libraries & Notebooks
+<div align="center">
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+</div>
+
+### 🛠️ Developer Tools
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub and Visual Studio Code" />
 </div>
 
 ---
