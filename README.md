@@ -105,10 +105,10 @@ ATME College of Engineering, Mysore · 2026
 <div align="center">
 
 <a href="https://github.com/syedmohammedsaad">
-  <img width="100%" src="https://ghchart.rshah.org/8b5cf6/syedmohammedsaad" alt="GitHub contribution calendar for Syed Mohammed Saad" />
+  <img width="100%" src="https://gitshine.com/graph?username=syedmohammedsaad&theme=tokyo-night&hide_border=true&area=true" alt="Dynamic GitHub contribution activity graph" />
 </a>
 
-<p><a href="https://github.com/syedmohammedsaad">View the full contribution calendar on GitHub ↗</a></p>
+<p><a href="https://github.com/syedmohammedsaad">View the live contribution calendar on GitHub ↗</a></p>
 
 </div>
 
