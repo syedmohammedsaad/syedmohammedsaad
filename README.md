@@ -17,9 +17,9 @@ Turning business questions into structured analysis, clear reporting and actiona
 
 ## About
 
-I am a Computer Science graduate specialising in Data Science from **ATME College of Engineering, Mysore**, with an **8.6/10 CGPA**. My interests sit at the intersection of data, technology and business: preparing and validating data, exploring patterns, writing SQL, building Power BI reports and communicating findings clearly.
+I am a Computer Science graduate specialising in Data Science from **ATME College of Engineering, Mysore**, with an **9.25/10 CGPA**. My interests sit at the intersection of data, technology and business: preparing and validating data, exploring patterns, writing SQL, building Power BI reports and communicating findings clearly.
 
-I have completed a Data Science internship at **KodNest Technologies (February–May 2026)** and built portfolio projects across procurement, supply chain, e-commerce, customer analytics, financial risk, demand forecasting and energy analytics.
+I currently work as a **Process Analyst at Mindful Automations, Mysore**, focusing on process analysis and automation. Previously, I completed a **Full Stack Developer internship at Gupio Services Pvt. Ltd. (February–May 2026)**, working with Node.js, PostgreSQL and React. I have also built portfolio projects across procurement, supply chain, e-commerce, customer analytics, financial risk, demand forecasting and energy analytics.
 
 I am exploring **entry-level Data Analyst, BI Analyst, Power BI Developer and Business Analyst** opportunities. I am based in India and open to international relocation where the employer can support the relevant work authorisation.
 
@@ -54,11 +54,16 @@ Each repository contains its own implementation details, dependencies, dataset n
 
 ## Experience
 
-**Data Science Intern — KodNest Technologies**  
+**Process Analyst — Mindful Automations, Mysore**  
+*Current role*
+
+- Work on process analysis, RPA and automation-oriented workflows.
+- Use Python and Excel to support process optimisation and reporting.
+
+**Full Stack Developer Intern — Gupio Services Pvt. Ltd., Bengaluru**  
 *February 2026 – May 2026*
 
-- Worked with data preparation, validation and analysis using Python, SQL and Excel.
-- Explored data patterns and supported visual reporting and dashboard work.
+- Worked with Node.js, PostgreSQL and React on full-stack development tasks.
 
 ## Education
 
