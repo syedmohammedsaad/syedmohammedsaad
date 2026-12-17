@@ -13,6 +13,7 @@
 <a href="https://syedmohammedsaad.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/syed-mohammed-saad-datascience"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:syedmohammedsaad2586@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="tel:+919740244441"><img src="https://img.shields.io/badge/PHONE-%2B91%209740244441-128C7E?style=for-the-badge&logo=phone&logoColor=white" alt="Phone" /></a>
 <a href="https://github.com/syedmohammedsaad"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
 <br/><br/>
@@ -60,6 +61,7 @@ I am a **Computer Science (Data Science) graduate** from **ATME College of Engin
 
 | Project | Focus | Repository |
 |---|---|---|
+| SaaS Product Analytics & Customer Retention | Subscription KPIs, acquisition channels, engagement and churn dashboard | [Explore](https://github.com/syedmohammedsaad/SaaS-Product-Analytics) |
 | Manufacturing Procurement & Supplier Performance Analytics | Procurement, supplier KPIs, delivery and quality analysis | [Explore](https://github.com/syedmohammedsaad/Manufacturing-Procurement-Supplier-Performance-Analytics) |
 | InsightGuard – Financial Fraud Detection | Transaction analytics, ML experiments, SHAP and Streamlit | [Explore](https://github.com/syedmohammedsaad/InsightGuard) |
 | Demand Forecasting & Inventory Optimization | Demand patterns, forecasting and inventory planning | [Explore](https://github.com/syedmohammedsaad/Demand-Forecasting-and-Inventory-Optimization) |
@@ -129,6 +131,7 @@ ATME College of Engineering, Mysore · 2026
 <div align="center">
 
 <a href="mailto:syedmohammedsaad2586@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
+<a href="tel:+919740244441"><img src="https://img.shields.io/badge/PHONE-%2B91%209740244441-128C7E?style=for-the-badge&logo=phone&logoColor=white" alt="Call me" /></a>
 <a href="https://www.linkedin.com/in/syed-mohammed-saad-datascience"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
 <a href="https://syedmohammedsaad.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-Visit-4338CA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit portfolio" /></a>
 
