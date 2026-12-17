@@ -78,16 +78,11 @@ Each project repository contains its implementation, dependencies, dataset notes
 
 ## Experience
 
-**Process Analyst — Mindful Automations, Mysore**  
-Current role
+**Data Science Intern — KodNest Technologies**
 
-- Work on process analysis and automation-oriented workflows.
-- Use Python and Excel to support process optimisation and reporting.
-
-**Full Stack Developer Intern — Gupio Services Pvt. Ltd., Bengaluru**  
-February 2026 – May 2026
-
-- Worked with Node.js, PostgreSQL and React on full-stack development tasks.
+- Worked on data preparation, validation and analysis.
+- Used Python, SQL and Excel for data-focused tasks.
+- Explored data patterns and communicated findings through visual reports and dashboards.
 
 ## Education
 
