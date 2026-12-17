@@ -81,6 +81,39 @@ ATME College of Engineering, Mysore · 2026
 - NPTEL, IIT Kanpur — Big Data Computing
 - Microsoft Excel — Beginner to Advanced
 
+## GitHub analytics
+
+<div align="center">
+
+<a href="https://github.com/syedmohammedsaad">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=syedmohammedsaad&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub profile statistics" />
+</a>
+<a href="https://github.com/syedmohammedsaad">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=syedmohammedsaad&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
+</a>
+
+<br/>
+
+<a href="https://github.com/syedmohammedsaad">
+  <img width="70%" src="https://streak-stats.demolab.com?user=syedmohammedsaad&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</a>
+
+</div>
+
+## Contribution activity
+
+<div align="center">
+
+<a href="https://github.com/syedmohammedsaad">
+  <img width="100%" src="https://ghchart.rshah.org/8b5cf6/syedmohammedsaad" alt="GitHub contribution calendar for Syed Mohammed Saad" />
+</a>
+
+<p><a href="https://github.com/syedmohammedsaad">View the full contribution calendar on GitHub ↗</a></p>
+
+</div>
+
+---
+ 
 ## Contact
 
 - **Portfolio:** https://syedmohammedsaad.github.io
