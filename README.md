@@ -61,7 +61,7 @@ I am a **Computer Science (Data Science) graduate** from **ATME College of Engin
 
 | Project | Focus | Repository |
 |---|---|---|
-| SaaS Product Analytics & Customer Retention | Subscription KPIs, acquisition channels, engagement and churn dashboard | [Explore](https://github.com/syedmohammedsaad/SaaS-Product-Analytics) |
+| SaaS Product Analytics & Customer Retention | Subscription KPIs, acquisition channels, engagement and churn dashboard | [Live demo](https://saas-appuct-analytics-danj8gxpdbtrwkpnzzfyvk.streamlit.app/) · [Repository](https://github.com/syedmohammedsaad/SaaS-Product-Analytics) |
 | Manufacturing Procurement & Supplier Performance Analytics | Procurement, supplier KPIs, delivery and quality analysis | [Explore](https://github.com/syedmohammedsaad/Manufacturing-Procurement-Supplier-Performance-Analytics) |
 | InsightGuard – Financial Fraud Detection | Transaction analytics, ML experiments, SHAP and Streamlit | [Explore](https://github.com/syedmohammedsaad/InsightGuard) |
 | Demand Forecasting & Inventory Optimization | Demand patterns, forecasting and inventory planning | [Explore](https://github.com/syedmohammedsaad/Demand-Forecasting-and-Inventory-Optimization) |
