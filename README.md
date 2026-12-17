@@ -28,8 +28,6 @@
 
 I am a **Computer Science (Data Science) graduate** from **ATME College of Engineering, Mysore (2026)** with an **8.6/10 CGPA**. I enjoy turning raw data into clear analysis, useful dashboards and practical business insights.
 
-- Currently working as a **Process Analyst at Mindful Automations, Mysore**, with a focus on process analysis and automation.
-- Previously completed a **Full Stack Developer internship at Gupio Services Pvt. Ltd., Bengaluru (February–May 2026)**, working with Node.js, PostgreSQL and React.
 - Interested in **Data Analyst, BI Analyst, Power BI Developer and Business Analyst** opportunities.
 - Based in India and open to international relocation where employer-supported work authorisation is available.
 
@@ -37,7 +35,7 @@ I am a **Computer Science (Data Science) graduate** from **ATME College of Engin
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,mysql,postgres,git,github,vscode,js,react,nodejs" alt="Technology icons" />
+<img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode" alt="Technology icons" />
 
 <br/><br/>
 
@@ -52,11 +50,11 @@ I am a **Computer Science (Data Science) graduate** from **ATME College of Engin
 | Area | Skills |
 |---|---|
 | Data analysis | Python, Pandas, NumPy, data cleaning, EDA |
-| Databases | SQL, MySQL, PostgreSQL |
+| Databases | SQL, MySQL |
 | Business intelligence | Power BI, DAX, Power Query, data modelling, KPI reporting |
 | Spreadsheets | Excel, PivotTables, lookup formulas, data validation |
 | Business analysis | Process analysis, operational reporting, requirements understanding |
-| Development | JavaScript, React, Node.js, Git |
+| Developer tools | Git, GitHub, Visual Studio Code |
 
 ## Featured projects
 
