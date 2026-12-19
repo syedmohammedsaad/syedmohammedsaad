@@ -57,117 +57,62 @@ I am a **Computer Science (Data Science) graduate** from **ATME College of Engin
 | Business analysis | Process analysis, operational reporting, requirements understanding |
 | Developer tools | Git, GitHub, Visual Studio Code |
 
-## Project domains
-
-Browse the projects in the same seven-domain order as my portfolio website. Each project has a clear **View Repository** link. Where a deployment is available, use **View Live Demo** to open it.
+## Projects
 
 ### 01 · Marketing & Product Analytics
 
-**SaaS Product Analytics**  
-Subscription KPIs, acquisition, engagement and churn analysis.  
-[**View Repository ↗**](https://github.com/syedmohammedsaad/SaaS-Product-Analytics) · [**View Live Demo ↗**](https://saas-appuct-analytics-danj8gxpdbtrwkpnzzfyvk.streamlit.app/)
-
-**Marketing Funnel & A/B Testing Analytics**  
-Funnel conversion, campaign efficiency and experiment measurement.  
-[**View Repository ↗**](https://github.com/syedmohammedsaad/Marketing-Funnel-AB-Testing) · [**View Live Demo ↗**](https://syedmohammedsaad.github.io/Marketing-Funnel-AB-Testing/)
-
-**Marketing Campaign Analytics**  
-Customer behaviour, campaign response and conversion prediction.  
-[**View Repository ↗**](https://github.com/syedmohammedsaad/Marketing-Campaign-Analytics)
-
-**Customer Churn Prediction & Retention Dashboard**  
-Churn drivers, prediction and customer retention reporting.  
-[**View Repository ↗**](https://github.com/syedmohammedsaad/Customer-Churn-Prediction-and-Retention-Dashboard)
-
----
+| Project | Links |
+|---|---|
+| **SaaS Product Analytics**<br/>Subscription KPIs, acquisition, engagement and churn | [Repository](https://github.com/syedmohammedsaad/SaaS-Product-Analytics) · [Live Demo](https://saas-appuct-analytics-danj8gxpdbtrwkpnzzfyvk.streamlit.app/) |
+| **Marketing Funnel & A/B Testing Analytics**<br/>Funnel conversion, campaign efficiency and experiments | [Repository](https://github.com/syedmohammedsaad/Marketing-Funnel-AB-Testing) · [Live Demo](https://syedmohammedsaad.github.io/Marketing-Funnel-AB-Testing/) |
+| **Marketing Campaign Analytics**<br/>Customer behaviour, campaign response and conversion prediction | [Repository](https://github.com/syedmohammedsaad/Marketing-Campaign-Analytics) |
+| **Customer Churn Prediction & Retention Dashboard**<br/>Churn drivers, prediction and retention reporting | [Repository](https://github.com/syedmohammedsaad/Customer-Churn-Prediction-and-Retention-Dashboard) |
 
 ### 02 · Healthcare Analytics
 
-**Healthcare Operations & Patient Analytics**  
-Patient flow, department performance, waiting times and length of stay.  
-[**View Repository ↗**](https://github.com/syedmohammedsaad/Healthcare-Operations-Patient-Analytics) · [**View Live Demo ↗**](https://syedmohammedsaad.github.io/Healthcare-Operations-Patient-Analytics/)
-
-**Healthcare Revenue Intelligence & Claims Denial Management**  
-Claim denials, denied value, payer trends and recovery prioritisation.  
-[**View Repository ↗**](https://github.com/syedmohammedsaad/Healthcare-Revenue-Intelligence-Claims-Denial-Management) · [**View Live Demo ↗**](https://syedmohammedsaad-healthcare-revenue-intelligence-cla-app-jk0axd.streamlit.app/)
-
-**Hospital Capacity, Staffing & Patient Flow Optimization**  
-Bed occupancy, admissions, discharge throughput, emergency waits and staffing coverage.  
-[**View Repository ↗**](https://github.com/syedmohammedsaad/Hospital-Capacity-Staffing-Patient-Flow-Optimization) · [**View Live Demo ↗**](https://syedmohammedsaad-hospital-capacity-staffing-patient--app-avfsgj.streamlit.app/)
-
----
+| Project | Links |
+|---|---|
+| **Healthcare Operations & Patient Analytics**<br/>Patient flow, department performance and waiting times | [Repository](https://github.com/syedmohammedsaad/Healthcare-Operations-Patient-Analytics) · [Live Demo](https://syedmohammedsaad.github.io/Healthcare-Operations-Patient-Analytics/) |
+| **Healthcare Revenue Intelligence & Claims Denial Management**<br/>Claim denials, payer trends and recovery priorities | [Repository](https://github.com/syedmohammedsaad/Healthcare-Revenue-Intelligence-Claims-Denial-Management) · [Live Demo](https://syedmohammedsaad-healthcare-revenue-intelligence-cla-app-jk0axd.streamlit.app/) |
+| **Hospital Capacity, Staffing & Patient Flow Optimization**<br/>Bed occupancy, admissions, discharge and staffing | [Repository](https://github.com/syedmohammedsaad/Hospital-Capacity-Staffing-Patient-Flow-Optimization) · [Live Demo](https://syedmohammedsaad-hospital-capacity-staffing-patient--app-avfsgj.streamlit.app/) |
 
 ### 03 · Business Analysis
 
-**Business Requirements & Process Improvement**  
-Stakeholder analysis, BRD, As-Is/To-Be, gap analysis, user stories and acceptance criteria.  
-[**View Repository ↗**](https://github.com/syedmohammedsaad/Business-Requirements-Process-Improvement)
-
-**Order-to-Cash Process Analysis**  
-O2C lifecycle, process KPIs, exception analysis, SQL reporting and UAT.  
-[**View Repository ↗**](https://github.com/syedmohammedsaad/Order-to-Cash-Process-Analysis)
-
-**Customer Onboarding Process Automation**  
-Onboarding workflow, requirements, automation rules, exceptions and UAT.  
-[**View Repository ↗**](https://github.com/syedmohammedsaad/Customer-Onboarding-Process-Automation)
-
----
+| Project | Links |
+|---|---|
+| **Business Requirements & Process Improvement**<br/>Stakeholder analysis, BRD, process mapping and user stories | [Repository](https://github.com/syedmohammedsaad/Business-Requirements-Process-Improvement) |
+| **Order-to-Cash Process Analysis**<br/>O2C process KPIs, exceptions, SQL reporting and UAT | [Repository](https://github.com/syedmohammedsaad/Order-to-Cash-Process-Analysis) |
+| **Customer Onboarding Process Automation**<br/>Onboarding workflows, requirements and automation | [Repository](https://github.com/syedmohammedsaad/Customer-Onboarding-Process-Automation) |
 
 ### 04 · Finance, Risk & Fintech Analytics
 
-**Credit Risk & Loan Default Prediction**  
-Credit-risk patterns, loan-default classification and model evaluation.  
-[**View Repository ↗**](https://github.com/syedmohammedsaad/Credit-Risk-Loan-Default-Prediction)
-
-**Fintech SME Credit Scoring & Portfolio Intelligence**  
-Explainable SME credit scorecard, portfolio risk segments and early-warning indicators.  
-[**View Repository ↗**](https://github.com/syedmohammedsaad/Fintech-SME-Credit-Scoring-Portfolio-Intelligence) · [**View Live Demo ↗**](https://syedmohammedsaad-fintech-sme-credit-scoring-portfoli-app-kcdidy.streamlit.app/)
-
-**InsightGuard — Financial Fraud Detection**  
-Transaction analytics, ML experiments and model explainability.  
-[**View Repository ↗**](https://github.com/syedmohammedsaad/InsightGuard) · [**View Live Demo ↗**](https://syedmohammedsaad-insightguard-appapp-klnbdw.streamlit.app/)
-
----
+| Project | Links |
+|---|---|
+| **Credit Risk & Loan Default Prediction**<br/>Credit-risk analysis and loan-default modelling | [Repository](https://github.com/syedmohammedsaad/Credit-Risk-Loan-Default-Prediction) |
+| **Fintech SME Credit Scoring & Portfolio Intelligence**<br/>SME credit scoring, portfolio risk and early-warning indicators | [Repository](https://github.com/syedmohammedsaad/Fintech-SME-Credit-Scoring-Portfolio-Intelligence) · [Live Demo](https://syedmohammedsaad-fintech-sme-credit-scoring-portfoli-app-kcdidy.streamlit.app/) |
+| **InsightGuard — Financial Fraud Detection**<br/>Transaction analytics, fraud detection and model explainability | [Repository](https://github.com/syedmohammedsaad/InsightGuard) · [Live Demo](https://syedmohammedsaad-insightguard-appapp-klnbdw.streamlit.app/) |
 
 ### 05 · Business Intelligence & Operations
 
-**Manufacturing Procurement & Supplier Performance Analytics**  
-Procurement, supplier KPIs, delivery and quality analysis.  
-[**View Repository ↗**](https://github.com/syedmohammedsaad/Manufacturing-Procurement-Supplier-Performance-Analytics)
-
-**E-Commerce Sales Analytics**  
-Sales, delivery, customer and product performance.  
-[**View Repository ↗**](https://github.com/syedmohammedsaad/E-Commerce-Sales-Analytics)
-
-**Supply Chain & Inventory Optimization Analysis**  
-Inventory, supplier and warehouse analysis.  
-[**View Repository ↗**](https://github.com/syedmohammedsaad/Supply-Chain-Inventory-Optimization-Analysis)
-
----
+| Project | Links |
+|---|---|
+| **Manufacturing Procurement & Supplier Performance Analytics**<br/>Procurement, supplier KPIs, delivery and quality | [Repository](https://github.com/syedmohammedsaad/Manufacturing-Procurement-Supplier-Performance-Analytics) |
+| **E-Commerce Sales Analytics**<br/>Sales, delivery, customer and product performance | [Repository](https://github.com/syedmohammedsaad/E-Commerce-Sales-Analytics) |
+| **Supply Chain & Inventory Optimization Analysis**<br/>Inventory, supplier and warehouse analysis | [Repository](https://github.com/syedmohammedsaad/Supply-Chain-Inventory-Optimization-Analysis) |
 
 ### 06 · Forecasting & Energy Analytics
 
-**Demand Forecasting & Inventory Optimization**  
-Demand patterns, forecasting and inventory planning.  
-[**View Repository ↗**](https://github.com/syedmohammedsaad/Demand-Forecasting-and-Inventory-Optimization)
-
-**Solar Performance Analytics**  
-Renewable-energy performance data analysis.  
-[**View Repository ↗**](https://github.com/syedmohammedsaad/solar-performance-analytics)
-
-**EnerTrade AI**  
-Energy-market data workflows and research simulator.  
-[**View Repository ↗**](https://github.com/syedmohammedsaad/enertrade-ai)
-
----
+| Project | Links |
+|---|---|
+| **Demand Forecasting & Inventory Optimization**<br/>Demand patterns, forecasting and inventory planning | [Repository](https://github.com/syedmohammedsaad/Demand-Forecasting-and-Inventory-Optimization) |
+| **Solar Performance Analytics**<br/>Renewable-energy performance analysis | [Repository](https://github.com/syedmohammedsaad/solar-performance-analytics) |
+| **EnerTrade AI**<br/>Energy-market data workflows and research simulation | [Repository](https://github.com/syedmohammedsaad/enertrade-ai) |
 
 ### 07 · Computer Vision & Applied AI
 
-**Driver Drowsiness Detection**  
-Computer vision and eye-state classification.  
-[**View Repository ↗**](https://github.com/syedmohammedsaad/driver-drowsiness-detection)
-
-> **Demo availability:** Live demo links are included only for projects with a documented deployment. Other projects currently link directly to their source repositories.
+| Project | Links |
+|---|---|
+| **Driver Drowsiness Detection**<br/>Computer vision and eye-state classification | [Repository](https://github.com/syedmohammedsaad/driver-drowsiness-detection) |
 
 ## Experience
 
