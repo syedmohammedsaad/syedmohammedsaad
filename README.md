@@ -122,32 +122,31 @@ Explore the portfolio across data analytics, business intelligence, business ana
 ATME College of Engineering, Mysore · 2026  
 **CGPA: 8.6/10**
 
-## Live GitHub dashboard
+## GitHub activity
 
 <div align="center">
 
 <a href="https://github.com/syedmohammedsaad">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=syedmohammedsaad&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&theme=tokyonight&hide_border=true" alt="Live GitHub statistics" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=syedmohammedsaad&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true" alt="GitHub profile statistics" />
 </a>
 <a href="https://github.com/syedmohammedsaad">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=syedmohammedsaad&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Live most-used languages" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=syedmohammedsaad&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
 </a>
 
-<br/>
+<br/><br/>
 
-<a href="https://github.com/syedmohammedsaad">
-  <img width="75%" src="https://streak-stats.demolab.com?user=syedmohammedsaad&theme=tokyonight&hide_border=true" alt="Live contribution streak" />
+<a href="https://streak-stats.demolab.com/?user=syedmohammedsaad&theme=tokyonight&hide_border=true">
+  <img width="70%" src="https://streak-stats.demolab.com?user=syedmohammedsaad&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </a>
 
-<br/>
+<br/><br/>
 
-<a href="https://github.com/syedmohammedsaad">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=syedmohammedsaad&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="Live GitHub contribution activity graph" />
+<a href="https://github.com/syedmohammedsaad?tab=overview&from=2026-01-01&to=2026-12-31">
+  <img src="https://img.shields.io/badge/VIEW-GitHub%20contributions-238636?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub contributions" />
 </a>
-
-<br/>
-
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=syedmohammedsaad&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub profile trophies" />
+<a href="https://github.com/syedmohammedsaad?tab=repositories">
+  <img src="https://img.shields.io/badge/EXPLORE-All%20repositories-1f6feb?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories" />
+</a>
 
 </div>
 
