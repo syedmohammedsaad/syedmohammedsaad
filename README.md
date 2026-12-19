@@ -63,10 +63,9 @@ I am a **Computer Science (Data Science) graduate** from **ATME College of Engin
 
 | Project | Links |
 |---|---|
-| **SaaS Product Analytics**<br/>Subscription KPIs, acquisition, engagement and churn | [Repository](https://github.com/syedmohammedsaad/SaaS-Product-Analytics) · [Live Demo](https://saas-appuct-analytics-danj8gxpdbtrwkpnzzfyvk.streamlit.app/) |
 | **Marketing Funnel & A/B Testing Analytics**<br/>Funnel conversion, campaign efficiency and experiments | [Repository](https://github.com/syedmohammedsaad/Marketing-Funnel-AB-Testing) · [Live Demo](https://syedmohammedsaad.github.io/Marketing-Funnel-AB-Testing/) |
+| **SaaS Product Analytics & Customer Retention**<br/>Subscription KPIs, acquisition, engagement and churn | [Repository](https://github.com/syedmohammedsaad/SaaS-Product-Analytics) · [Live Demo](https://saas-appuct-analytics-danj8gxpdbtrwkpnzzfyvk.streamlit.app/) |
 | **Marketing Campaign Analytics**<br/>Customer behaviour, campaign response and conversion prediction | [Repository](https://github.com/syedmohammedsaad/Marketing-Campaign-Analytics) |
-| **Customer Churn Prediction & Retention Dashboard**<br/>Churn drivers, prediction and retention reporting | [Repository](https://github.com/syedmohammedsaad/Customer-Churn-Prediction-and-Retention-Dashboard) |
 
 ### 02 · Healthcare Analytics
 
@@ -88,17 +87,17 @@ I am a **Computer Science (Data Science) graduate** from **ATME College of Engin
 
 | Project | Links |
 |---|---|
+| **InsightGuard — Financial Fraud Detection**<br/>Transaction analytics, fraud detection and model explainability | [Repository](https://github.com/syedmohammedsaad/InsightGuard) · [Live Demo](https://syedmohammedsaad-insightguard-appapp-klnbdw.streamlit.app/) |
 | **Credit Risk & Loan Default Prediction**<br/>Credit-risk analysis and loan-default modelling | [Repository](https://github.com/syedmohammedsaad/Credit-Risk-Loan-Default-Prediction) |
 | **Fintech SME Credit Scoring & Portfolio Intelligence**<br/>SME credit scoring, portfolio risk and early-warning indicators | [Repository](https://github.com/syedmohammedsaad/Fintech-SME-Credit-Scoring-Portfolio-Intelligence) · [Live Demo](https://syedmohammedsaad-fintech-sme-credit-scoring-portfoli-app-kcdidy.streamlit.app/) |
-| **InsightGuard — Financial Fraud Detection**<br/>Transaction analytics, fraud detection and model explainability | [Repository](https://github.com/syedmohammedsaad/InsightGuard) · [Live Demo](https://syedmohammedsaad-insightguard-appapp-klnbdw.streamlit.app/) |
 
 ### 05 · Business Intelligence & Operations
 
 | Project | Links |
 |---|---|
 | **Manufacturing Procurement & Supplier Performance Analytics**<br/>Procurement, supplier KPIs, delivery and quality | [Repository](https://github.com/syedmohammedsaad/Manufacturing-Procurement-Supplier-Performance-Analytics) |
+| **Supply Chain & Inventory Optimization**<br/>Sales, profitability, stock levels, suppliers and warehouse performance | [Repository](https://github.com/syedmohammedsaad/Supply-Chain-Inventory-Optimization-Analysis) |
 | **E-Commerce Sales Analytics**<br/>Sales, delivery, customer and product performance | [Repository](https://github.com/syedmohammedsaad/E-Commerce-Sales-Analytics) |
-| **Supply Chain & Inventory Optimization Analysis**<br/>Inventory, supplier and warehouse analysis | [Repository](https://github.com/syedmohammedsaad/Supply-Chain-Inventory-Optimization-Analysis) |
 
 ### 06 · Forecasting & Energy Analytics
 
